@@ -9,7 +9,7 @@ Ambil gambar utama dari halaman web, simpan sebagai PDF, ZIP, foto satu-satu (GI
 
 ## Dua mode (tab "Pilih gambar")
 - **Halaman ini**: gambar utama halaman muncul otomatis. Klik gambar untuk memilih, atau isi "dari ... sampai ...". Untuk halaman panjang yang gambarnya muncul saat digulir, pakai "Gulir halaman otomatis" di Alat lainnya.
-- **Galeri berhalaman** (seperti eh_helper): thumbnail + nomor halaman. Ekstensi mengambil semua halaman di latar belakang sampai halaman terakhir, mengambil ukuran penuh (bukan thumbnail), lalu langsung menyiapkan "1 sampai N". Tinggal klik **Unduh**.
+- **Galeri berhalaman**: thumbnail + nomor halaman. Ekstensi mengambil semua halaman di latar belakang sampai halaman terakhir, mengambil ukuran penuh (bukan thumbnail), lalu langsung menyiapkan "1 sampai N". Tinggal klik **Unduh**.
 
 **Fokus gambar** memilih apa yang ditampilkan: Otomatis, Hanya gambar tinggi, Hanya gambar lebar, Semua gambar besar, atau Semua gambar.
 
