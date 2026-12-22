@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "MiDocs Extension",
+  "version": "1.12.1",
+  "description": "Ambil gambar utama dari halaman web (termasuk semua halaman galeri sekaligus), potong, lalu simpan sebagai PDF, ZIP, GIF asli, atau langsung ke folder.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "notifications",
+    "declarativeNetRequest",
+    "downloads"
+  ],
+  "optional_host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "MiDocs Extension: ambil gambar jadi PDF / folder",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+P"
+      },
+      "description": "Buka / tutup MiDocs Extension"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><title>MiDocs Extension - Folder penyimpan</title>
+<style>
+  :root{color-scheme:light dark;--bg:#12151c;--card:#1a1f2b;--line:#2b3244;--fg:#e8ebf2;--mut:#9aa4ba;--pri:#2463ff}
+  @media (prefers-color-scheme:light){:root{--bg:#f4f6fb;--card:#fff;--line:#d7deec;--fg:#151a26;--mut:#5a6579}}
+  *{box-sizing:border-box;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  body{margin:0;background:var(--bg);color:var(--fg);padding:18px;font-size:14px;line-height:1.45}
+  h1{font-size:16px;margin:0 0 4px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:12px}
+  .muted{color:var(--mut);font-size:13px}
+  .name{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;word-break:break-all;margin:6px 0 2px}
+  button{height:40px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--fg);padding:0 16px;font:inherit;cursor:pointer;width:100%;margin-top:10px}
+  button.primary{background:var(--pri);border-color:var(--pri);color:#fff;font-weight:600}
+  button[hidden]{display:none}
+  .ok{color:#22c55e}.warn{color:#f59e0b}
+</style></head>
+<body>
+  <h1>MiDocs Extension</h1>
+  <div class="muted">Penyimpan ke folder pilihanmu. Biarkan jendela ini terbuka (boleh diminimalkan) saat mengunduh.</div>
+  <div class="card">
+    <div class="muted">Folder tujuan</div>
+    <div class="name" id="name">(belum dipilih)</div>
+    <div id="state" class="muted"></div>
+    <button class="primary" id="pick">Pilih folder…</button>
+    <button id="allow" hidden>Izinkan akses ke folder ini</button>
+  </div>
+  <script src="saver.js"></script>
+</body></html>
